@@ -1,28 +1,30 @@
 {
- "cg_alerted": {},
+ "cg_alerted": {
+  "world-liberty-financial": 1795919887
+ },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1795901945,
+ "last_cg": 1795919887,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
-  "world-liberty-financial",
-  "variational-x",
-  "zylo-ecosystem",
   "usd1-wlfi",
-  "pumpchan",
-  "pudgy-penguins",
-  "bitcoin",
-  "pearl-2",
+  "world-liberty-financial",
+  "zylo-ecosystem",
   "venice-token",
-  "zcash",
-  "pons",
-  "stellar",
-  "chainlink",
-  "fetch-ai",
-  "pump-fun"
+  "hyperliquid",
+  "near",
+  "sui",
+  "beldex",
+  "pudgy-penguins",
+  "injective-protocol",
+  "hedera-hashgraph",
+  "render-token",
+  "optimism",
+  "akash-network",
+  "aave"
  ],
  "wallets": {}
 }
