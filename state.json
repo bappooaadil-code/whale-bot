@@ -1,28 +1,30 @@
 {
- "cg_alerted": {},
+ "cg_alerted": {
+  "rain": 1796080605
+ },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1796032705,
+ "last_cg": 1796080605,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
   "world-liberty-financial",
-  "evaa-protocol",
+  "pumpchan",
   "pudgy-penguins",
-  "cash-cat",
-  "euler",
+  "evaa-protocol",
+  "extended-2",
+  "venice-token",
   "bitcoin",
+  "chainlink",
+  "pearl-2",
+  "zcash",
   "lighter",
-  "usd1-wlfi",
-  "fight-2",
-  "ether-fi",
-  "hyperliquid",
-  "official-trump",
-  "montra",
-  "ethereum",
-  "pearl-2"
+  "derive",
+  "pump-fun",
+  "zano",
+  "solana"
  ],
  "wallets": {}
 }
