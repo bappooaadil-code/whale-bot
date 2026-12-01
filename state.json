@@ -1,29 +1,29 @@
 {
  "cg_alerted": {
-  "rain": 1796080605
+  "bitway": 1796126124
  },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1796080605,
+ "last_cg": 1796126124,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
+  "extended-2",
   "world-liberty-financial",
-  "pumpchan",
   "pudgy-penguins",
   "evaa-protocol",
-  "extended-2",
-  "venice-token",
-  "bitcoin",
-  "chainlink",
-  "pearl-2",
-  "zcash",
-  "lighter",
   "derive",
-  "pump-fun",
-  "zano",
+  "sui",
+  "bitcoin",
+  "hyperliquid",
+  "lighter",
+  "pons",
+  "kinetiq",
+  "official-trump",
+  "pearl-2",
+  "aero",
   "solana"
  ],
  "wallets": {}
