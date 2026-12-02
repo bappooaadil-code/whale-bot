@@ -1,30 +1,30 @@
 {
  "cg_alerted": {
-  "bitway": 1796126124
+  "ritual": 1796206386
  },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1796126124,
+ "last_cg": 1796206386,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
-  "extended-2",
+  "ritual",
+  "monad",
+  "evaa-protocol",
+  "bless-2",
+  "stonk-3",
+  "fight-2",
   "world-liberty-financial",
   "pudgy-penguins",
-  "evaa-protocol",
-  "derive",
-  "sui",
-  "bitcoin",
   "hyperliquid",
-  "lighter",
-  "pons",
-  "kinetiq",
-  "official-trump",
-  "pearl-2",
-  "aero",
-  "solana"
+  "montra",
+  "solana",
+  "zcash",
+  "bitcoin",
+  "ethereum",
+  "bittensor"
  ],
  "wallets": {}
 }
