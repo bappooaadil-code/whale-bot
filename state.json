@@ -1,32 +1,38 @@
 {
  "cg_alerted": {
-  "beldex": 1796445966,
-  "bianrensheng": 1796445966,
-  "bitway": 1796445966
+  "arbitrum": 1796478667,
+  "ethereum": 1796478667,
+  "jupiter-exchange-solana": 1796478667,
+  "monero": 1796478667,
+  "nexo": 1796478667,
+  "uniswap": 1796478667,
+  "venice-token": 1796478667,
+  "worldcoin-wld": 1796478667,
+  "zcash": 1796478667
  },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1796445966,
+ "last_cg": 1796478667,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
   "bitcoin",
-  "quantus",
   "solana",
-  "hyperliquid",
+  "ethereum",
   "starknet",
-  "bittensor",
-  "near",
   "zcash",
+  "bittensor",
+  "hyperliquid",
   "algorand",
-  "ripple",
+  "sui",
+  "quantum-resistant-ledger",
+  "quantus",
+  "near",
+  "world-liberty-financial",
   "pearl-2",
-  "plasma",
-  "backpack",
-  "pump-fun",
-  "ethereum"
+  "uniswap"
  ],
  "wallets": {}
 }
