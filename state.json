@@ -1,30 +1,30 @@
 {
  "cg_alerted": {
-  "starknet": 1796506653
+  "starknet": 1796525087
  },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1796506653,
+ "last_cg": 1796525087,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
-  "algorand",
-  "bitcoin",
-  "quantus",
   "starknet",
-  "nervos-network",
-  "hyperliquid",
-  "quantum-resistant-ledger",
-  "zcash",
+  "bitcoin",
+  "algorand",
+  "quantus",
   "solana",
-  "venice-token",
-  "bittensor",
+  "nervos-network",
+  "hedera-hashgraph",
   "sui",
-  "pudgy-penguins",
-  "monero",
-  "quant-network"
+  "zcash",
+  "aave",
+  "hyperliquid",
+  "world-liberty-financial",
+  "uniswap",
+  "morpho",
+  "quantum-resistant-ledger"
  ],
  "wallets": {}
 }
