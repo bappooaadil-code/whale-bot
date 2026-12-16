@@ -1,28 +1,30 @@
 {
- "cg_alerted": {},
+ "cg_alerted": {
+  "bitway": 1797406209
+ },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1797349504,
+ "last_cg": 1797406209,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
+  "lighter",
   "zcash",
   "bitcoin",
-  "solana",
-  "near",
-  "starknet",
+  "pons",
+  "pearl-2",
+  "frax-share",
   "hyperliquid",
-  "sui",
-  "pudgy-penguins",
-  "ark",
-  "bittensor",
-  "ethereum",
-  "algorand",
-  "efficientfrontier",
   "venice-token",
-  "ethena"
+  "starknet",
+  "peanut-the-squirrel",
+  "near",
+  "binancecoin",
+  "cosmos",
+  "ripple",
+  "injective-protocol"
  ],
  "wallets": {}
 }
