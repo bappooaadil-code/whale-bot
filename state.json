@@ -1,30 +1,30 @@
 {
  "cg_alerted": {
-  "venice-token": 1797632863
+  "pepe": 1797643986
  },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1797632863,
+ "last_cg": 1797643986,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
   "gala",
-  "venice-token",
-  "bitcoin",
-  "pump-fun",
-  "natix-network",
-  "pi-network",
-  "aave",
   "solana",
-  "ethereum",
-  "hyperliquid",
+  "starknet",
+  "extended-2",
+  "zcash",
+  "bitcoin",
   "monad",
   "sui",
-  "arbitrum",
-  "chainlink",
-  "zcash"
+  "genlayer",
+  "initia",
+  "ethereum",
+  "pi-network",
+  "bless-2",
+  "ethena",
+  "grass"
  ],
  "wallets": {}
 }
