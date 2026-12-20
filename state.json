@@ -1,30 +1,30 @@
 {
  "cg_alerted": {
-  "bitway": 1797753323
+  "bitway": 1797775500
  },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1797753323,
+ "last_cg": 1797775500,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
-  "bitcoin",
-  "starknet",
-  "peaq-2",
-  "zcash",
-  "venice-token",
+  "skyai",
   "solana",
-  "elrond-erd-2",
-  "near",
+  "arbitrum",
+  "bitcoin",
+  "venice-token",
+  "ethena",
+  "bitway",
+  "initia",
+  "starknet",
+  "spx6900",
   "lighter",
-  "monero",
-  "arweave",
-  "injective-protocol",
-  "bittensor",
-  "vechain",
-  "aero"
+  "river",
+  "kaspa",
+  "ethereum",
+  "algorand"
  ],
  "wallets": {}
 }
