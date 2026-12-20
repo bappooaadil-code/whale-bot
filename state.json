@@ -1,28 +1,30 @@
 {
- "cg_alerted": {},
+ "cg_alerted": {
+  "bitway": 1797732062
+ },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1797722377,
+ "last_cg": 1797732062,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
+  "natix-network",
   "solana",
   "starknet",
   "bitcoin",
-  "natix-network",
-  "spx6900",
-  "aero",
+  "pons",
   "hyperliquid",
-  "venice-token",
-  "jelly-my-jelly",
-  "ethereum",
+  "monero",
+  "ethena",
+  "pump-fun",
   "bittensor",
   "ripple",
-  "pump-fun",
-  "virtual-protocol",
-  "ethena"
+  "pearl-2",
+  "lighter",
+  "sui",
+  "monad"
  ],
  "wallets": {}
 }
