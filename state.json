@@ -1,28 +1,30 @@
 {
- "cg_alerted": {},
+ "cg_alerted": {
+  "pearl-2": 1797893794
+ },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1797868857,
+ "last_cg": 1797893794,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
   "ondo-finance",
   "bitcoin",
-  "home",
-  "ethereum",
-  "sui",
-  "starknet",
-  "venice-token",
+  "hyperliquid",
   "zcash",
-  "bittensor",
+  "starknet",
+  "home",
   "solana",
-  "near",
-  "pons",
-  "virtual-protocol",
-  "quant-network",
-  "aptos"
+  "venice-token",
+  "ripple",
+  "aave",
+  "monero",
+  "ethereum",
+  "arbitrum",
+  "genlayer",
+  "derive"
  ],
  "wallets": {}
 }
