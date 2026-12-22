@@ -1,28 +1,31 @@
 {
- "cg_alerted": {},
+ "cg_alerted": {
+  "kaspa": 1797978621,
+  "zcash": 1797978621
+ },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1797961522,
+ "last_cg": 1797978621,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
+  "zcash",
+  "bitcoin",
   "ondo-finance",
-  "bittensor",
+  "aero",
+  "solana",
   "starknet",
   "hyperliquid",
-  "bitcoin",
-  "zcash",
-  "venice-token",
-  "fetch-ai",
+  "sui",
+  "bittensor",
   "lighter",
-  "monad",
-  "genlayer",
+  "ethereum",
   "near",
-  "dogecoin",
-  "extended-2",
-  "pump-fun"
+  "pearl-2",
+  "ripple",
+  "akash-network"
  ],
  "wallets": {}
 }
