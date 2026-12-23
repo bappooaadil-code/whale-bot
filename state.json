@@ -1,28 +1,31 @@
 {
- "cg_alerted": {},
+ "cg_alerted": {
+  "bitway": 1798044178,
+  "rain": 1798044178
+ },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1798017300,
+ "last_cg": 1798044178,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
-  "dia-data",
   "zcash",
+  "venice-token",
+  "starknet",
   "bitcoin",
   "solana",
-  "starknet",
   "ondo-finance",
-  "ethereum",
-  "venice-token",
-  "sui",
+  "home",
   "pearl-2",
-  "sky",
-  "pump-fun",
-  "fetch-ai",
-  "neosoul",
-  "power-protocol"
+  "near",
+  "algorand",
+  "ripple",
+  "lighter",
+  "world-liberty-financial",
+  "hyperliquid",
+  "dia-data"
  ],
  "wallets": {}
 }
