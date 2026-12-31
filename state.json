@@ -1,28 +1,30 @@
 {
- "cg_alerted": {},
+ "cg_alerted": {
+  "magma-finance": 1798735601
+ },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1798706375,
+ "last_cg": 1798735601,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
-  "near",
-  "starknet",
-  "bittensor",
-  "zcash",
-  "magma-finance",
-  "venice-token",
-  "pump-fun",
-  "solana",
-  "ripple",
-  "sui",
   "bitcoin",
-  "algorand",
+  "zcash",
+  "starknet",
+  "solana",
+  "lighter",
   "hyperliquid",
-  "mina-protocol",
-  "derive"
+  "ethereum",
+  "magma-finance",
+  "pearl-2",
+  "pons",
+  "bittensor",
+  "ondo-finance",
+  "venice-token",
+  "pi-network",
+  "kaspa"
  ],
  "wallets": {}
 }
