@@ -1,31 +1,30 @@
 {
  "cg_alerted": {
-  "magma-finance": 1798755565,
-  "memecore": 1798755565
+  "memecore": 1798772139
  },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1798755565,
+ "last_cg": 1798772139,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
-  "official-trump",
-  "solana",
-  "bittensor",
-  "starknet",
-  "avalanche-2",
-  "zcash",
-  "pump-fun",
-  "venice-token",
-  "antseed",
   "bitcoin",
-  "pi-network",
+  "zcash",
+  "official-trump",
+  "ethereum",
+  "canton-network",
+  "derive",
+  "ondo-finance",
+  "starknet",
+  "magma-finance",
   "near",
-  "ethena",
-  "sui",
-  "hedera-hashgraph"
+  "polkadot",
+  "stonk-3",
+  "stellar",
+  "worldcoin-wld",
+  "pi-network"
  ],
  "wallets": {}
 }
