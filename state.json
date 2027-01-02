@@ -1,30 +1,30 @@
 {
  "cg_alerted": {
-  "memecore": 1798869453
+  "memecore": 1798896077
  },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1798869453,
+ "last_cg": 1798896077,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
+  "hyperliquid",
+  "official-trump",
   "bitcoin",
-  "skyai",
-  "avantis",
   "magma-finance",
-  "pi-network",
-  "starknet",
-  "pump-fun",
+  "zcash",
+  "venice-token",
   "bittensor",
-  "solana",
-  "ondo-finance",
+  "starknet",
   "near",
+  "fetch-ai",
+  "arbitrum",
+  "pi-network",
   "render-token",
-  "ripple",
-  "aero",
-  "dash"
+  "pieverse",
+  "akash-network"
  ],
  "wallets": {}
 }
