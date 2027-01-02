@@ -1,30 +1,30 @@
 {
  "cg_alerted": {
-  "memecore": 1798828469
+  "magma-finance": 1798848369
  },
  "dex_alerted": {},
  "helius_credits": 0,
  "helius_month": "",
  "helius_warned": false,
- "last_cg": 1798828469,
+ "last_cg": 1798848369,
  "last_wallets": 0,
  "tg_offset": 550211754,
  "trending": [
-  "bitcoin",
-  "magma-finance",
-  "venice-token",
-  "pump-fun",
-  "near",
-  "zcash",
-  "solana",
-  "bittensor",
-  "midnight-3",
-  "hyperliquid",
-  "kaspa",
-  "lighter",
   "official-trump",
+  "bitcoin",
+  "venice-token",
+  "hyperliquid",
+  "bittensor",
+  "quant-network",
   "starknet",
-  "ethena"
+  "internet-computer",
+  "ultima",
+  "solana",
+  "pump-fun",
+  "zcash",
+  "pi-network",
+  "skyai",
+  "flare-networks"
  ],
  "wallets": {}
 }
